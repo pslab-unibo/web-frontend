@@ -52,7 +52,7 @@ portfolio:
       content : Protelis is a stand-alone JVM-based language for aggregate computing.
       link : "http://protelis.github.io/"
     - name : ScaFi
-      image : images/projects/scafi.png
+      image : images/projects/scafi.svg
       image_webp : images/projects/scafi.png
       categories :
         - Domain-Specific Language
