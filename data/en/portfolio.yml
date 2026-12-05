@@ -35,6 +35,14 @@ portfolio:
         - BDI Agent Programming
       content: JaKtA is a Kotlin based framework for BDI agent programming
       link: "https://jakta-bdi.github.io/"
+    - name: Phyelds
+      image: images/projects/phyelds.svg
+      image_webp: images/projects/phyelds.png
+      categories :
+        - Domain-Specific Language
+        - Aggregate Computing
+      content: Phyelds is a Python library for Aggregate Computing.
+      link: "https://phyelds.github.io/phyelds/"
     - name : Protelis
       image : https://protelis.github.io/images/logo2.png
       image_webp : https://protelis.github.io/images/logo2.png
